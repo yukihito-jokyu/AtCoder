@@ -1,0 +1,2 @@
+code/go/**
+!code/go/go.mod
